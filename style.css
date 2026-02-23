@@ -8,3 +8,17 @@ a{
     cursor: pointer;
     behavior: smooth;
 }
+
+.article-3 img{
+    width: 200px;
+}
+
+.article-3 button{
+    margin-left: 20px;
+}
+
+
+.article-2 button{
+    margin-left: 15px;
+}
+
